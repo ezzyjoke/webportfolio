@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<meta name="description" content="Portfolio" />
+		<title>Fadi's Portfolio</title>
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-row">
+				<a class="brand" href="#">My Portfolio</a>
+				<button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+				<nav id="main-nav" class="main-nav" aria-label="Primary">
+					<ul>
+						<li><a href="#projects">My Projects</a></li>
+						<li><a href="#about">About me</a></li>
+						<li><a href="#contact">Contact</a></li>
+					</ul>
+				</nav>
+					<select class="btn small" onchange="var fn = window[this.value]; if (typeof fn === 'function') fn(); if (this.value === 'reset') this.value = '';">
+					<option value="">Theme</option>
+					<option value="clryellow">Yellow</option>
+					<option value="clrblue">Blue</option>
+					<option value="clrprpl">Purple</option>
+					<option value="reset">Green</option>
+				</select>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container">
+					<h1>Hey, my name is Fadi.</h1>
+					<p class="lede">A current student who enjoys exploring niche tech stuff.</p>
+					<p><a class="btn" href="#projects">View projects</a></p>
+                <div class="hero-waveform">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+                </div>
+            </section>
+        </main>
+
+			<section id="projects" class="container projects">
+				<h2>Featured Projects</h2>
+
+				<div class="grid playlists">
+
+					<article class="playlist-card">
+						<div class="playlist-cover">
+							<span><img src="img/foldercomp.png" alt="JAR Folder Comparer"></span>
+						</div>
+						<h3>JAR Folder Comparer</h3>
+						<p>Compares JAR files names in two different folders and shows differences.</p>
+						<p><a class="btn small" href="#">Open</a></p>
+					</article>
+					
+
+					<article class="playlist-card">
+						<div class="playlist-cover">
+							<span><img src="img/script.png" alt="Script Analyzer"></span>
+						</div>
+						<h3>Script Analyzer</h3>
+						<p>Uses Python and AI to generate a summary a file.</p>
+						<p><a class="btn small" href="#">Open</a></p>
+					</article>
+
+					<article class="playlist-card">
+						<div class="playlist-cover">
+							<span><img src="img/piggy.png" alt="budget tracker"></span>
+						</div>
+						<h3>budget tracker</h3>
+						<p>Helps manage personal finances and track expenses.</p>
+						<p><a class="btn small" href="#">Open</a></p>
+					</article>
+
+				</div>
+			</section>
+			        <section class="stack">
+  					<h2>Tech I Use</h2>
+  				<div class="stack-row">
+    				<span>HTML</span>
+    				<span>CSS</span>
+					<span>JavaScript</span>
+    				<span>Linux</span>
+					<span>Python</span>
+					<span>Bash</span>
+    				<span>Git</span>
+    				<span>Adobe</span>
+					<span>Database</span>
+  				</div>
+			</section>
+
+			<section id="about" class="container about">
+				<h2>About me</h2>
+				<p>I’m Fadi, a tech enthusiast and current student exploring web development, Linux, and other topics like networking,github and many more.</p>
+                <br>
+                <h2>What I Can Offer:</h2>
+                <ul>
+                    <li><strong>Web Development:</strong> Designing responsive, interactive websites with HTML, CSS, JavaScript, and React.</li>
+    				<li><strong>Linux & Scripting:</strong> Advanced Linux usage, Bash scripting, and Python for automation, and problem-solving.</li>
+    				<li><strong>Networking & Databases:</strong> Understanding of networking protocols and SQL (MySQL) for efficient data management.</li>
+    				<li><strong>AI:</strong> Prompt engineering, building AI-driven tools with OpenClaw, and integrating AI into projects.</li>
+                    <li><strong>Adobe Editing:</strong> Using Photoshop, Illustrator, Premiere Pro, and After Effects- icons made by me!</li>
+                </ul>
+				<h2>Skills</h2>
+				<ul>
+					<li><strong>Frontend:</strong> HTML, CSS, JavaScript, and React</li>
+    				<li><strong>Scripting:</strong> Python, Bash</li>
+    				<li><strong>Databases:</strong> SQL (MySQL)</li>
+    				<li><strong>Version Control:</strong> Git, GitHub</li>
+    				<li><strong>Problem Solving:</strong> Debugging, algorithms, and workflow optimization</li>
+				</ul>
+			</section>
+
+			<section id="github" class="container">
+  				<h2>Check My GitHub</h2>
+  				<p>View more projects and code on my GitHub page.</p>
+  				<a href="https://github.com/ezzyjoke" class="btn" target="_blank">Go to GitHub</a>
+			</section>
+			<section id="contact" class="container contact">
+				<h2>Contact</h2>
+				<p>Reach out to me: <a href="mailto:soon">soon</a></p>
+			</section>
+
+		<footer class="site-footer">
+			<div class="container footer-row">
+                <p>Fadi's Portfolio</p>
+				<nav aria-label="Footer">
+				</nav>
+			</div>
+		</footer>
+
+		<script src="js/script.js" defer></script>
+		<script src="js/themes.js" defer></script>
+	</body>
+</html>
